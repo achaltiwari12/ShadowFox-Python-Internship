@@ -1,0 +1,1 @@
+# No second question is provided for Classes and Objects in the assignment PDF.

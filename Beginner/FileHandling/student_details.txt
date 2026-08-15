@@ -1,0 +1,65 @@
+Name : John
+Gender : M
+DOB : 05/04/1988
+Maths : 55
+Physics : 45
+Chemistry : 56
+English : 87
+Biology : 21
+Economics : 52
+History : 89
+Total Marks : 405
+Average : 57.86
+----------------------------------------
+Name : Suresh
+Gender : M
+DOB : 4/5/1987
+Maths : 75
+Physics : 55
+Chemistry : 
+English : 64
+Biology : 90
+Economics : 61
+History : 58
+Total Marks : 403
+Average : 57.57
+----------------------------------------
+Name : Ramesh
+Gender : M
+DOB : 25/5/1989
+Maths : 25
+Physics : 54
+Chemistry : 89
+English : 76
+Biology : 95
+Economics : 87
+History : 56
+Total Marks : 482
+Average : 68.86
+----------------------------------------
+Name : Jessica
+Gender : F
+DOB : 12/8/1990
+Maths : 78
+Physics : 55
+Chemistry : 86
+English : 63
+Biology : 54
+Economics : 89
+History : 75
+Total Marks : 500
+Average : 71.43
+----------------------------------------
+Name : Jennifer
+Gender : F
+DOB : 2/9/1989
+Maths : 58
+Physics : 96
+Chemistry : 78
+English : 46
+Biology : 96
+Economics : 77
+History : 83
+Total Marks : 534
+Average : 76.29
+----------------------------------------
